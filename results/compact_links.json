@@ -1,0 +1,242 @@
+[
+ {
+  "table": "T02",
+  "generator": "G1",
+  "detection": 0.9433044733044733,
+  "naming": 0.9504
+ },
+ {
+  "table": "T02",
+  "generator": "G6",
+  "detection": 0.9930591630591631,
+  "naming": 0.6622583333333334
+ },
+ {
+  "table": "T04",
+  "generator": "G3",
+  "detection": 0.9999847182375793,
+  "naming": 0.9482833333333334
+ },
+ {
+  "table": "T05",
+  "generator": "G2",
+  "detection": 0.9998122065727699,
+  "naming": 1.0
+ },
+ {
+  "table": "T06",
+  "generator": "G2",
+  "detection": 0.8322433460076045,
+  "naming": 0.7708750000000001
+ },
+ {
+  "table": "T07",
+  "generator": "G7",
+  "detection": 0.993156899810964,
+  "naming": 0.7234666666666666
+ },
+ {
+  "table": "T08",
+  "generator": "G3",
+  "detection": 1.0,
+  "naming": 0.9822333333333333
+ },
+ {
+  "table": "T10",
+  "generator": "G6",
+  "detection": 0.967362755651238,
+  "naming": 0.9187666666666666
+ },
+ {
+  "table": "T10",
+  "generator": "G8",
+  "detection": 0.9996986006458558,
+  "naming": 0.9068666666666667
+ },
+ {
+  "table": "T11",
+  "generator": "G4",
+  "detection": 0.9960325770796975,
+  "naming": 0.8382916666666667
+ },
+ {
+  "table": "T12",
+  "generator": "G1",
+  "detection": 0.9354475703324808,
+  "naming": 0.9251083333333333
+ },
+ {
+  "table": "T13",
+  "generator": "G1",
+  "detection": 0.8220461559779801,
+  "naming": 0.8735416666666667
+ },
+ {
+  "table": "T15",
+  "generator": "G8",
+  "detection": 0.9997443919365395,
+  "naming": 0.9390416666666667
+ },
+ {
+  "table": "T15",
+  "generator": "G9",
+  "detection": 0.9993665385807834,
+  "naming": 0.939275
+ },
+ {
+  "table": "T16",
+  "generator": "G5",
+  "detection": 0.788013987112997,
+  "naming": 0.9573166666666667
+ },
+ {
+  "table": "T17",
+  "generator": "G5",
+  "detection": 0.6050736022308323,
+  "naming": 0.7104916666666666
+ },
+ {
+  "table": "T18",
+  "generator": "G5",
+  "detection": 0.9713523345341527,
+  "naming": 0.9959749999999999
+ },
+ {
+  "table": "T19",
+  "generator": "G4",
+  "detection": 0.9574317711035251,
+  "naming": 0.9109416666666666
+ },
+ {
+  "table": "T20",
+  "generator": "G3",
+  "detection": 0.9999592114208021,
+  "naming": 0.8289666666666666
+ },
+ {
+  "table": "T21",
+  "generator": "G8",
+  "detection": 1.0,
+  "naming": 0.9345166666666667
+ },
+ {
+  "table": "T22",
+  "generator": "G2",
+  "detection": 0.7397046160159343,
+  "naming": 0.9895999999999999
+ },
+ {
+  "table": "T22",
+  "generator": "G4",
+  "detection": 0.7797534970823871,
+  "naming": 0.8735916666666667
+ },
+ {
+  "table": "T23",
+  "generator": "G7",
+  "detection": 0.7125576743040157,
+  "naming": 0.6158250000000001
+ },
+ {
+  "table": "T25",
+  "generator": "G6",
+  "detection": 0.9344243284225756,
+  "naming": 0.7248416666666667
+ },
+ {
+  "table": "T26",
+  "generator": "G1",
+  "detection": 0.9702928509905254,
+  "naming": 0.9150916666666666
+ },
+ {
+  "table": "T27",
+  "generator": "G6",
+  "detection": 0.9537988362427265,
+  "naming": 0.7628166666666667
+ },
+ {
+  "table": "T27",
+  "generator": "G7",
+  "detection": 0.9881130507065669,
+  "naming": 0.5842666666666667
+ },
+ {
+  "table": "T28",
+  "generator": "G5",
+  "detection": 0.8185815602836879,
+  "naming": 0.9854666666666666
+ },
+ {
+  "table": "T28",
+  "generator": "G9",
+  "detection": 0.9999921197793539,
+  "naming": 0.9428000000000001
+ },
+ {
+  "table": "T29",
+  "generator": "G2",
+  "detection": 0.9810006744357481,
+  "naming": 0.9566166666666667
+ },
+ {
+  "table": "T30",
+  "generator": "G8",
+  "detection": 0.9998811433664375,
+  "naming": 0.9437416666666666
+ },
+ {
+  "table": "T31",
+  "generator": "G3",
+  "detection": 0.9775506735596927,
+  "naming": 0.9140583333333332
+ },
+ {
+  "table": "T33",
+  "generator": "G9",
+  "detection": 0.9986756722753066,
+  "naming": 0.7418250000000001
+ },
+ {
+  "table": "T34",
+  "generator": "G4",
+  "detection": 0.9790430622009568,
+  "naming": 0.8946666666666667
+ },
+ {
+  "table": "T35",
+  "generator": "G7",
+  "detection": 0.9975240384615386,
+  "naming": 0.7536833333333334
+ },
+ {
+  "table": "T36",
+  "generator": "G1",
+  "detection": 0.6701700276789245,
+  "naming": 0.6644333333333333
+ },
+ {
+  "table": "T36",
+  "generator": "G3",
+  "detection": 0.7738004257001757,
+  "naming": 0.8529666666666668
+ },
+ {
+  "table": "T36",
+  "generator": "G4",
+  "detection": 0.6157949908718441,
+  "naming": 0.6608916666666667
+ },
+ {
+  "table": "T37",
+  "generator": "G9",
+  "detection": 0.9996511807975222,
+  "naming": 0.9721333333333333
+ },
+ {
+  "table": "T38",
+  "generator": "G9",
+  "detection": 0.9995206915163823,
+  "naming": 0.5972583333333333
+ }
+]

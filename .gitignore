@@ -1,0 +1,20 @@
+__pycache__/
+*.egg-info/
+.venv/
+.cache/
+.pytest_cache/
+.ruff_cache/
+
+# Competition data and everything made from its rows stays out
+data/
+train/
+test/
+*.csv
+*.zip
+*.npz
+*.parquet
+*.pt
+*.ckpt
+*.safetensors
+kaggle.json
+.env

@@ -1,0 +1,2162 @@
+[
+ {
+  "table": "T02",
+  "host": "G1",
+  "recipe": "G1",
+  "auc": 0.5798
+ },
+ {
+  "table": "T02",
+  "host": "G6",
+  "recipe": "G1",
+  "auc": 1.0
+ },
+ {
+  "table": "T02",
+  "host": "G1",
+  "recipe": "G2",
+  "auc": 0.9659
+ },
+ {
+  "table": "T02",
+  "host": "G6",
+  "recipe": "G2",
+  "auc": 0.99995
+ },
+ {
+  "table": "T02",
+  "host": "G1",
+  "recipe": "G3",
+  "auc": 1.0
+ },
+ {
+  "table": "T02",
+  "host": "G6",
+  "recipe": "G3",
+  "auc": 0.98705
+ },
+ {
+  "table": "T02",
+  "host": "G1",
+  "recipe": "G4",
+  "auc": 0.7112
+ },
+ {
+  "table": "T02",
+  "host": "G6",
+  "recipe": "G4",
+  "auc": 0.99985
+ },
+ {
+  "table": "T02",
+  "host": "G1",
+  "recipe": "G5",
+  "auc": 0.99985
+ },
+ {
+  "table": "T02",
+  "host": "G6",
+  "recipe": "G5",
+  "auc": 0.9416
+ },
+ {
+  "table": "T02",
+  "host": "G1",
+  "recipe": "G6",
+  "auc": 0.7756
+ },
+ {
+  "table": "T02",
+  "host": "G6",
+  "recipe": "G6",
+  "auc": 0.9998
+ },
+ {
+  "table": "T02",
+  "host": "G1",
+  "recipe": "G7",
+  "auc": 0.9834
+ },
+ {
+  "table": "T02",
+  "host": "G6",
+  "recipe": "G7",
+  "auc": 0.9297
+ },
+ {
+  "table": "T02",
+  "host": "G1",
+  "recipe": "G8",
+  "auc": 0.99995
+ },
+ {
+  "table": "T02",
+  "host": "G6",
+  "recipe": "G8",
+  "auc": 0.99975
+ },
+ {
+  "table": "T02",
+  "host": "G1",
+  "recipe": "G9",
+  "auc": 1.0
+ },
+ {
+  "table": "T02",
+  "host": "G6",
+  "recipe": "G9",
+  "auc": 0.9999
+ },
+ {
+  "table": "T04",
+  "host": "G3",
+  "recipe": "G1",
+  "auc": 0.9948
+ },
+ {
+  "table": "T04",
+  "host": "G3",
+  "recipe": "G2",
+  "auc": 0.99905
+ },
+ {
+  "table": "T04",
+  "host": "G3",
+  "recipe": "G3",
+  "auc": 0.9942
+ },
+ {
+  "table": "T04",
+  "host": "G3",
+  "recipe": "G4",
+  "auc": 0.9937
+ },
+ {
+  "table": "T04",
+  "host": "G3",
+  "recipe": "G5",
+  "auc": 0.9997
+ },
+ {
+  "table": "T04",
+  "host": "G3",
+  "recipe": "G6",
+  "auc": 0.9949
+ },
+ {
+  "table": "T04",
+  "host": "G3",
+  "recipe": "G7",
+  "auc": 0.99545
+ },
+ {
+  "table": "T04",
+  "host": "G3",
+  "recipe": "G8",
+  "auc": 0.99965
+ },
+ {
+  "table": "T04",
+  "host": "G3",
+  "recipe": "G9",
+  "auc": 0.9996
+ },
+ {
+  "table": "T05",
+  "host": "G2",
+  "recipe": "G1",
+  "auc": 0.97885
+ },
+ {
+  "table": "T05",
+  "host": "G2",
+  "recipe": "G2",
+  "auc": 0.67585
+ },
+ {
+  "table": "T05",
+  "host": "G2",
+  "recipe": "G3",
+  "auc": 0.999
+ },
+ {
+  "table": "T05",
+  "host": "G2",
+  "recipe": "G4",
+  "auc": 0.98045
+ },
+ {
+  "table": "T05",
+  "host": "G2",
+  "recipe": "G5",
+  "auc": 1.0
+ },
+ {
+  "table": "T05",
+  "host": "G2",
+  "recipe": "G6",
+  "auc": 0.99255
+ },
+ {
+  "table": "T05",
+  "host": "G2",
+  "recipe": "G7",
+  "auc": 0.98575
+ },
+ {
+  "table": "T05",
+  "host": "G2",
+  "recipe": "G8",
+  "auc": 1.0
+ },
+ {
+  "table": "T05",
+  "host": "G2",
+  "recipe": "G9",
+  "auc": 0.99765
+ },
+ {
+  "table": "T06",
+  "host": "G2",
+  "recipe": "G1",
+  "auc": 0.8253
+ },
+ {
+  "table": "T06",
+  "host": "G2",
+  "recipe": "G2",
+  "auc": 0.7312
+ },
+ {
+  "table": "T06",
+  "host": "G2",
+  "recipe": "G3",
+  "auc": 0.9917
+ },
+ {
+  "table": "T06",
+  "host": "G2",
+  "recipe": "G4",
+  "auc": 0.90815
+ },
+ {
+  "table": "T06",
+  "host": "G2",
+  "recipe": "G5",
+  "auc": 0.9831
+ },
+ {
+  "table": "T06",
+  "host": "G2",
+  "recipe": "G6",
+  "auc": 0.9016
+ },
+ {
+  "table": "T06",
+  "host": "G2",
+  "recipe": "G7",
+  "auc": 0.95215
+ },
+ {
+  "table": "T06",
+  "host": "G2",
+  "recipe": "G8",
+  "auc": 0.9542
+ },
+ {
+  "table": "T06",
+  "host": "G2",
+  "recipe": "G9",
+  "auc": 0.93105
+ },
+ {
+  "table": "T07",
+  "host": "G7",
+  "recipe": "G1",
+  "auc": 0.9478
+ },
+ {
+  "table": "T07",
+  "host": "G7",
+  "recipe": "G2",
+  "auc": 0.9714
+ },
+ {
+  "table": "T07",
+  "host": "G7",
+  "recipe": "G3",
+  "auc": 0.98485
+ },
+ {
+  "table": "T07",
+  "host": "G7",
+  "recipe": "G4",
+  "auc": 0.92455
+ },
+ {
+  "table": "T07",
+  "host": "G7",
+  "recipe": "G5",
+  "auc": 0.9981
+ },
+ {
+  "table": "T07",
+  "host": "G7",
+  "recipe": "G6",
+  "auc": 0.9838
+ },
+ {
+  "table": "T07",
+  "host": "G7",
+  "recipe": "G7",
+  "auc": 0.8756
+ },
+ {
+  "table": "T07",
+  "host": "G7",
+  "recipe": "G8",
+  "auc": 0.99855
+ },
+ {
+  "table": "T07",
+  "host": "G7",
+  "recipe": "G9",
+  "auc": 0.9903
+ },
+ {
+  "table": "T08",
+  "host": "G3",
+  "recipe": "G1",
+  "auc": 0.9996
+ },
+ {
+  "table": "T08",
+  "host": "G3",
+  "recipe": "G2",
+  "auc": 0.99945
+ },
+ {
+  "table": "T08",
+  "host": "G3",
+  "recipe": "G3",
+  "auc": 0.94175
+ },
+ {
+  "table": "T08",
+  "host": "G3",
+  "recipe": "G4",
+  "auc": 0.99925
+ },
+ {
+  "table": "T08",
+  "host": "G3",
+  "recipe": "G5",
+  "auc": 0.9985
+ },
+ {
+  "table": "T08",
+  "host": "G3",
+  "recipe": "G6",
+  "auc": 0.99875
+ },
+ {
+  "table": "T08",
+  "host": "G3",
+  "recipe": "G7",
+  "auc": 0.9632
+ },
+ {
+  "table": "T08",
+  "host": "G3",
+  "recipe": "G8",
+  "auc": 0.99055
+ },
+ {
+  "table": "T08",
+  "host": "G3",
+  "recipe": "G9",
+  "auc": 0.9933
+ },
+ {
+  "table": "T10",
+  "host": "G6",
+  "recipe": "G1",
+  "auc": 0.99975
+ },
+ {
+  "table": "T10",
+  "host": "G8",
+  "recipe": "G1",
+  "auc": 0.99985
+ },
+ {
+  "table": "T10",
+  "host": "G6",
+  "recipe": "G2",
+  "auc": 1.0
+ },
+ {
+  "table": "T10",
+  "host": "G8",
+  "recipe": "G2",
+  "auc": 1.0
+ },
+ {
+  "table": "T10",
+  "host": "G6",
+  "recipe": "G3",
+  "auc": 0.9979
+ },
+ {
+  "table": "T10",
+  "host": "G8",
+  "recipe": "G3",
+  "auc": 0.99955
+ },
+ {
+  "table": "T10",
+  "host": "G6",
+  "recipe": "G4",
+  "auc": 0.99985
+ },
+ {
+  "table": "T10",
+  "host": "G8",
+  "recipe": "G4",
+  "auc": 0.9998
+ },
+ {
+  "table": "T10",
+  "host": "G6",
+  "recipe": "G5",
+  "auc": 0.9991
+ },
+ {
+  "table": "T10",
+  "host": "G8",
+  "recipe": "G5",
+  "auc": 0.9998
+ },
+ {
+  "table": "T10",
+  "host": "G6",
+  "recipe": "G6",
+  "auc": 0.99605
+ },
+ {
+  "table": "T10",
+  "host": "G8",
+  "recipe": "G6",
+  "auc": 0.9999
+ },
+ {
+  "table": "T10",
+  "host": "G6",
+  "recipe": "G7",
+  "auc": 0.9973
+ },
+ {
+  "table": "T10",
+  "host": "G8",
+  "recipe": "G7",
+  "auc": 0.9974
+ },
+ {
+  "table": "T10",
+  "host": "G6",
+  "recipe": "G8",
+  "auc": 1.0
+ },
+ {
+  "table": "T10",
+  "host": "G8",
+  "recipe": "G8",
+  "auc": 0.99795
+ },
+ {
+  "table": "T10",
+  "host": "G6",
+  "recipe": "G9",
+  "auc": 0.99985
+ },
+ {
+  "table": "T10",
+  "host": "G8",
+  "recipe": "G9",
+  "auc": 0.9965
+ },
+ {
+  "table": "T11",
+  "host": "G4",
+  "recipe": "G1",
+  "auc": 0.7346
+ },
+ {
+  "table": "T11",
+  "host": "G4",
+  "recipe": "G2",
+  "auc": 0.99535
+ },
+ {
+  "table": "T11",
+  "host": "G4",
+  "recipe": "G3",
+  "auc": 0.9678
+ },
+ {
+  "table": "T11",
+  "host": "G4",
+  "recipe": "G4",
+  "auc": 0.7146
+ },
+ {
+  "table": "T11",
+  "host": "G4",
+  "recipe": "G5",
+  "auc": 0.9922
+ },
+ {
+  "table": "T11",
+  "host": "G4",
+  "recipe": "G6",
+  "auc": 0.87255
+ },
+ {
+  "table": "T11",
+  "host": "G4",
+  "recipe": "G7",
+  "auc": 0.8178
+ },
+ {
+  "table": "T11",
+  "host": "G4",
+  "recipe": "G8",
+  "auc": 1.0
+ },
+ {
+  "table": "T11",
+  "host": "G4",
+  "recipe": "G9",
+  "auc": 0.99375
+ },
+ {
+  "table": "T12",
+  "host": "G1",
+  "recipe": "G1",
+  "auc": 0.68665
+ },
+ {
+  "table": "T12",
+  "host": "G1",
+  "recipe": "G2",
+  "auc": 0.94645
+ },
+ {
+  "table": "T12",
+  "host": "G1",
+  "recipe": "G3",
+  "auc": 0.9962
+ },
+ {
+  "table": "T12",
+  "host": "G1",
+  "recipe": "G4",
+  "auc": 0.78735
+ },
+ {
+  "table": "T12",
+  "host": "G1",
+  "recipe": "G5",
+  "auc": 0.9976
+ },
+ {
+  "table": "T12",
+  "host": "G1",
+  "recipe": "G6",
+  "auc": 0.7665
+ },
+ {
+  "table": "T12",
+  "host": "G1",
+  "recipe": "G7",
+  "auc": 0.98635
+ },
+ {
+  "table": "T12",
+  "host": "G1",
+  "recipe": "G8",
+  "auc": 0.99995
+ },
+ {
+  "table": "T12",
+  "host": "G1",
+  "recipe": "G9",
+  "auc": 0.999
+ },
+ {
+  "table": "T13",
+  "host": "G1",
+  "recipe": "G1",
+  "auc": 0.5147
+ },
+ {
+  "table": "T13",
+  "host": "G1",
+  "recipe": "G2",
+  "auc": 0.85025
+ },
+ {
+  "table": "T13",
+  "host": "G1",
+  "recipe": "G3",
+  "auc": 0.99355
+ },
+ {
+  "table": "T13",
+  "host": "G1",
+  "recipe": "G4",
+  "auc": 0.62035
+ },
+ {
+  "table": "T13",
+  "host": "G1",
+  "recipe": "G5",
+  "auc": 0.96275
+ },
+ {
+  "table": "T13",
+  "host": "G1",
+  "recipe": "G6",
+  "auc": 0.85465
+ },
+ {
+  "table": "T13",
+  "host": "G1",
+  "recipe": "G7",
+  "auc": 0.95295
+ },
+ {
+  "table": "T13",
+  "host": "G1",
+  "recipe": "G8",
+  "auc": 0.99605
+ },
+ {
+  "table": "T13",
+  "host": "G1",
+  "recipe": "G9",
+  "auc": 0.98085
+ },
+ {
+  "table": "T15",
+  "host": "G8",
+  "recipe": "G1",
+  "auc": 0.9954
+ },
+ {
+  "table": "T15",
+  "host": "G9",
+  "recipe": "G1",
+  "auc": 0.99125
+ },
+ {
+  "table": "T15",
+  "host": "G8",
+  "recipe": "G2",
+  "auc": 0.99915
+ },
+ {
+  "table": "T15",
+  "host": "G9",
+  "recipe": "G2",
+  "auc": 0.99885
+ },
+ {
+  "table": "T15",
+  "host": "G8",
+  "recipe": "G3",
+  "auc": 0.9975
+ },
+ {
+  "table": "T15",
+  "host": "G9",
+  "recipe": "G3",
+  "auc": 0.99985
+ },
+ {
+  "table": "T15",
+  "host": "G8",
+  "recipe": "G4",
+  "auc": 0.9978
+ },
+ {
+  "table": "T15",
+  "host": "G9",
+  "recipe": "G4",
+  "auc": 0.99695
+ },
+ {
+  "table": "T15",
+  "host": "G8",
+  "recipe": "G5",
+  "auc": 0.99995
+ },
+ {
+  "table": "T15",
+  "host": "G9",
+  "recipe": "G5",
+  "auc": 0.99995
+ },
+ {
+  "table": "T15",
+  "host": "G8",
+  "recipe": "G6",
+  "auc": 0.9955
+ },
+ {
+  "table": "T15",
+  "host": "G9",
+  "recipe": "G6",
+  "auc": 0.9958
+ },
+ {
+  "table": "T15",
+  "host": "G8",
+  "recipe": "G7",
+  "auc": 0.9794
+ },
+ {
+  "table": "T15",
+  "host": "G9",
+  "recipe": "G7",
+  "auc": 0.9983
+ },
+ {
+  "table": "T15",
+  "host": "G8",
+  "recipe": "G8",
+  "auc": 0.98615
+ },
+ {
+  "table": "T15",
+  "host": "G9",
+  "recipe": "G8",
+  "auc": 0.9982
+ },
+ {
+  "table": "T15",
+  "host": "G8",
+  "recipe": "G9",
+  "auc": 0.937
+ },
+ {
+  "table": "T15",
+  "host": "G9",
+  "recipe": "G9",
+  "auc": 0.99085
+ },
+ {
+  "table": "T16",
+  "host": "G5",
+  "recipe": "G1",
+  "auc": 0.97535
+ },
+ {
+  "table": "T16",
+  "host": "G5",
+  "recipe": "G2",
+  "auc": 0.99575
+ },
+ {
+  "table": "T16",
+  "host": "G5",
+  "recipe": "G3",
+  "auc": 0.98445
+ },
+ {
+  "table": "T16",
+  "host": "G5",
+  "recipe": "G4",
+  "auc": 0.97025
+ },
+ {
+  "table": "T16",
+  "host": "G5",
+  "recipe": "G5",
+  "auc": 0.65415
+ },
+ {
+  "table": "T16",
+  "host": "G5",
+  "recipe": "G6",
+  "auc": 0.9794
+ },
+ {
+  "table": "T16",
+  "host": "G5",
+  "recipe": "G7",
+  "auc": 0.872
+ },
+ {
+  "table": "T16",
+  "host": "G5",
+  "recipe": "G8",
+  "auc": 0.99975
+ },
+ {
+  "table": "T16",
+  "host": "G5",
+  "recipe": "G9",
+  "auc": 0.99775
+ },
+ {
+  "table": "T17",
+  "host": "G5",
+  "recipe": "G1",
+  "auc": 0.79615
+ },
+ {
+  "table": "T17",
+  "host": "G5",
+  "recipe": "G2",
+  "auc": 0.8039
+ },
+ {
+  "table": "T17",
+  "host": "G5",
+  "recipe": "G3",
+  "auc": 0.9357
+ },
+ {
+  "table": "T17",
+  "host": "G5",
+  "recipe": "G4",
+  "auc": 0.73775
+ },
+ {
+  "table": "T17",
+  "host": "G5",
+  "recipe": "G5",
+  "auc": 0.74055
+ },
+ {
+  "table": "T17",
+  "host": "G5",
+  "recipe": "G6",
+  "auc": 0.8007
+ },
+ {
+  "table": "T17",
+  "host": "G5",
+  "recipe": "G7",
+  "auc": 0.8114
+ },
+ {
+  "table": "T17",
+  "host": "G5",
+  "recipe": "G8",
+  "auc": 0.9669
+ },
+ {
+  "table": "T17",
+  "host": "G5",
+  "recipe": "G9",
+  "auc": 0.9505
+ },
+ {
+  "table": "T18",
+  "host": "G5",
+  "recipe": "G1",
+  "auc": 1.0
+ },
+ {
+  "table": "T18",
+  "host": "G5",
+  "recipe": "G2",
+  "auc": 1.0
+ },
+ {
+  "table": "T18",
+  "host": "G5",
+  "recipe": "G3",
+  "auc": 0.99895
+ },
+ {
+  "table": "T18",
+  "host": "G5",
+  "recipe": "G4",
+  "auc": 1.0
+ },
+ {
+  "table": "T18",
+  "host": "G5",
+  "recipe": "G5",
+  "auc": 0.70575
+ },
+ {
+  "table": "T18",
+  "host": "G5",
+  "recipe": "G6",
+  "auc": 0.9997
+ },
+ {
+  "table": "T18",
+  "host": "G5",
+  "recipe": "G7",
+  "auc": 0.9787
+ },
+ {
+  "table": "T18",
+  "host": "G5",
+  "recipe": "G8",
+  "auc": 1.0
+ },
+ {
+  "table": "T18",
+  "host": "G5",
+  "recipe": "G9",
+  "auc": 0.99965
+ },
+ {
+  "table": "T19",
+  "host": "G4",
+  "recipe": "G1",
+  "auc": 0.728
+ },
+ {
+  "table": "T19",
+  "host": "G4",
+  "recipe": "G2",
+  "auc": 0.96315
+ },
+ {
+  "table": "T19",
+  "host": "G4",
+  "recipe": "G3",
+  "auc": 1.0
+ },
+ {
+  "table": "T19",
+  "host": "G4",
+  "recipe": "G4",
+  "auc": 0.6106
+ },
+ {
+  "table": "T19",
+  "host": "G4",
+  "recipe": "G5",
+  "auc": 0.99625
+ },
+ {
+  "table": "T19",
+  "host": "G4",
+  "recipe": "G6",
+  "auc": 0.85375
+ },
+ {
+  "table": "T19",
+  "host": "G4",
+  "recipe": "G7",
+  "auc": 0.98805
+ },
+ {
+  "table": "T19",
+  "host": "G4",
+  "recipe": "G8",
+  "auc": 0.99965
+ },
+ {
+  "table": "T19",
+  "host": "G4",
+  "recipe": "G9",
+  "auc": 0.9992
+ },
+ {
+  "table": "T20",
+  "host": "G3",
+  "recipe": "G1",
+  "auc": 0.984
+ },
+ {
+  "table": "T20",
+  "host": "G3",
+  "recipe": "G2",
+  "auc": 0.9986
+ },
+ {
+  "table": "T20",
+  "host": "G3",
+  "recipe": "G3",
+  "auc": 0.99145
+ },
+ {
+  "table": "T20",
+  "host": "G3",
+  "recipe": "G4",
+  "auc": 0.98735
+ },
+ {
+  "table": "T20",
+  "host": "G3",
+  "recipe": "G5",
+  "auc": 0.99965
+ },
+ {
+  "table": "T20",
+  "host": "G3",
+  "recipe": "G6",
+  "auc": 0.99775
+ },
+ {
+  "table": "T20",
+  "host": "G3",
+  "recipe": "G7",
+  "auc": 0.9925
+ },
+ {
+  "table": "T20",
+  "host": "G3",
+  "recipe": "G8",
+  "auc": 0.99795
+ },
+ {
+  "table": "T20",
+  "host": "G3",
+  "recipe": "G9",
+  "auc": 0.99555
+ },
+ {
+  "table": "T21",
+  "host": "G8",
+  "recipe": "G1",
+  "auc": 0.9981
+ },
+ {
+  "table": "T21",
+  "host": "G8",
+  "recipe": "G2",
+  "auc": 0.98775
+ },
+ {
+  "table": "T21",
+  "host": "G8",
+  "recipe": "G3",
+  "auc": 0.99085
+ },
+ {
+  "table": "T21",
+  "host": "G8",
+  "recipe": "G4",
+  "auc": 0.9898
+ },
+ {
+  "table": "T21",
+  "host": "G8",
+  "recipe": "G5",
+  "auc": 0.9999
+ },
+ {
+  "table": "T21",
+  "host": "G8",
+  "recipe": "G6",
+  "auc": 0.99945
+ },
+ {
+  "table": "T21",
+  "host": "G8",
+  "recipe": "G7",
+  "auc": 0.9668
+ },
+ {
+  "table": "T21",
+  "host": "G8",
+  "recipe": "G8",
+  "auc": 0.9323
+ },
+ {
+  "table": "T21",
+  "host": "G8",
+  "recipe": "G9",
+  "auc": 0.8654
+ },
+ {
+  "table": "T22",
+  "host": "G2",
+  "recipe": "G1",
+  "auc": 0.9708
+ },
+ {
+  "table": "T22",
+  "host": "G4",
+  "recipe": "G1",
+  "auc": 0.8404
+ },
+ {
+  "table": "T22",
+  "host": "G2",
+  "recipe": "G2",
+  "auc": 0.4466
+ },
+ {
+  "table": "T22",
+  "host": "G4",
+  "recipe": "G2",
+  "auc": 0.83575
+ },
+ {
+  "table": "T22",
+  "host": "G2",
+  "recipe": "G3",
+  "auc": 0.99995
+ },
+ {
+  "table": "T22",
+  "host": "G4",
+  "recipe": "G3",
+  "auc": 0.9991
+ },
+ {
+  "table": "T22",
+  "host": "G2",
+  "recipe": "G4",
+  "auc": 0.90335
+ },
+ {
+  "table": "T22",
+  "host": "G4",
+  "recipe": "G4",
+  "auc": 0.6694
+ },
+ {
+  "table": "T22",
+  "host": "G2",
+  "recipe": "G5",
+  "auc": 0.95685
+ },
+ {
+  "table": "T22",
+  "host": "G4",
+  "recipe": "G5",
+  "auc": 0.9643
+ },
+ {
+  "table": "T22",
+  "host": "G2",
+  "recipe": "G6",
+  "auc": 0.97905
+ },
+ {
+  "table": "T22",
+  "host": "G4",
+  "recipe": "G6",
+  "auc": 0.93435
+ },
+ {
+  "table": "T22",
+  "host": "G2",
+  "recipe": "G7",
+  "auc": 0.98395
+ },
+ {
+  "table": "T22",
+  "host": "G4",
+  "recipe": "G7",
+  "auc": 0.9681
+ },
+ {
+  "table": "T22",
+  "host": "G2",
+  "recipe": "G8",
+  "auc": 1.0
+ },
+ {
+  "table": "T22",
+  "host": "G4",
+  "recipe": "G8",
+  "auc": 0.9999
+ },
+ {
+  "table": "T22",
+  "host": "G2",
+  "recipe": "G9",
+  "auc": 0.9996
+ },
+ {
+  "table": "T22",
+  "host": "G4",
+  "recipe": "G9",
+  "auc": 0.9976
+ },
+ {
+  "table": "T23",
+  "host": "G7",
+  "recipe": "G1",
+  "auc": 0.71645
+ },
+ {
+  "table": "T23",
+  "host": "G7",
+  "recipe": "G2",
+  "auc": 0.8665
+ },
+ {
+  "table": "T23",
+  "host": "G7",
+  "recipe": "G3",
+  "auc": 0.88655
+ },
+ {
+  "table": "T23",
+  "host": "G7",
+  "recipe": "G4",
+  "auc": 0.7051
+ },
+ {
+  "table": "T23",
+  "host": "G7",
+  "recipe": "G5",
+  "auc": 0.77735
+ },
+ {
+  "table": "T23",
+  "host": "G7",
+  "recipe": "G6",
+  "auc": 0.59525
+ },
+ {
+  "table": "T23",
+  "host": "G7",
+  "recipe": "G7",
+  "auc": 0.6527
+ },
+ {
+  "table": "T23",
+  "host": "G7",
+  "recipe": "G8",
+  "auc": 0.9642
+ },
+ {
+  "table": "T23",
+  "host": "G7",
+  "recipe": "G9",
+  "auc": 0.78755
+ },
+ {
+  "table": "T25",
+  "host": "G6",
+  "recipe": "G1",
+  "auc": 0.65935
+ },
+ {
+  "table": "T25",
+  "host": "G6",
+  "recipe": "G2",
+  "auc": 0.96265
+ },
+ {
+  "table": "T25",
+  "host": "G6",
+  "recipe": "G3",
+  "auc": 0.97865
+ },
+ {
+  "table": "T25",
+  "host": "G6",
+  "recipe": "G4",
+  "auc": 0.67845
+ },
+ {
+  "table": "T25",
+  "host": "G6",
+  "recipe": "G5",
+  "auc": 0.96325
+ },
+ {
+  "table": "T25",
+  "host": "G6",
+  "recipe": "G6",
+  "auc": 0.73355
+ },
+ {
+  "table": "T25",
+  "host": "G6",
+  "recipe": "G7",
+  "auc": 0.81645
+ },
+ {
+  "table": "T25",
+  "host": "G6",
+  "recipe": "G8",
+  "auc": 0.99655
+ },
+ {
+  "table": "T25",
+  "host": "G6",
+  "recipe": "G9",
+  "auc": 0.99885
+ },
+ {
+  "table": "T26",
+  "host": "G1",
+  "recipe": "G1",
+  "auc": 0.5402
+ },
+ {
+  "table": "T26",
+  "host": "G1",
+  "recipe": "G2",
+  "auc": 0.9288
+ },
+ {
+  "table": "T26",
+  "host": "G1",
+  "recipe": "G3",
+  "auc": 0.99975
+ },
+ {
+  "table": "T26",
+  "host": "G1",
+  "recipe": "G4",
+  "auc": 0.55605
+ },
+ {
+  "table": "T26",
+  "host": "G1",
+  "recipe": "G5",
+  "auc": 0.99685
+ },
+ {
+  "table": "T26",
+  "host": "G1",
+  "recipe": "G6",
+  "auc": 0.74875
+ },
+ {
+  "table": "T26",
+  "host": "G1",
+  "recipe": "G7",
+  "auc": 0.9843
+ },
+ {
+  "table": "T26",
+  "host": "G1",
+  "recipe": "G8",
+  "auc": 0.99855
+ },
+ {
+  "table": "T26",
+  "host": "G1",
+  "recipe": "G9",
+  "auc": 0.9976
+ },
+ {
+  "table": "T27",
+  "host": "G6",
+  "recipe": "G1",
+  "auc": 0.736
+ },
+ {
+  "table": "T27",
+  "host": "G7",
+  "recipe": "G1",
+  "auc": 0.86785
+ },
+ {
+  "table": "T27",
+  "host": "G6",
+  "recipe": "G2",
+  "auc": 0.98435
+ },
+ {
+  "table": "T27",
+  "host": "G7",
+  "recipe": "G2",
+  "auc": 0.89485
+ },
+ {
+  "table": "T27",
+  "host": "G6",
+  "recipe": "G3",
+  "auc": 0.98345
+ },
+ {
+  "table": "T27",
+  "host": "G7",
+  "recipe": "G3",
+  "auc": 0.92695
+ },
+ {
+  "table": "T27",
+  "host": "G6",
+  "recipe": "G4",
+  "auc": 0.73235
+ },
+ {
+  "table": "T27",
+  "host": "G7",
+  "recipe": "G4",
+  "auc": 0.9084
+ },
+ {
+  "table": "T27",
+  "host": "G6",
+  "recipe": "G5",
+  "auc": 0.98995
+ },
+ {
+  "table": "T27",
+  "host": "G7",
+  "recipe": "G5",
+  "auc": 0.997
+ },
+ {
+  "table": "T27",
+  "host": "G6",
+  "recipe": "G6",
+  "auc": 0.78285
+ },
+ {
+  "table": "T27",
+  "host": "G7",
+  "recipe": "G6",
+  "auc": 0.9601
+ },
+ {
+  "table": "T27",
+  "host": "G6",
+  "recipe": "G7",
+  "auc": 0.9198
+ },
+ {
+  "table": "T27",
+  "host": "G7",
+  "recipe": "G7",
+  "auc": 0.88955
+ },
+ {
+  "table": "T27",
+  "host": "G6",
+  "recipe": "G8",
+  "auc": 0.99725
+ },
+ {
+  "table": "T27",
+  "host": "G7",
+  "recipe": "G8",
+  "auc": 0.9783
+ },
+ {
+  "table": "T27",
+  "host": "G6",
+  "recipe": "G9",
+  "auc": 0.9939
+ },
+ {
+  "table": "T27",
+  "host": "G7",
+  "recipe": "G9",
+  "auc": 0.95725
+ },
+ {
+  "table": "T28",
+  "host": "G5",
+  "recipe": "G1",
+  "auc": 0.99135
+ },
+ {
+  "table": "T28",
+  "host": "G9",
+  "recipe": "G1",
+  "auc": 0.9988
+ },
+ {
+  "table": "T28",
+  "host": "G5",
+  "recipe": "G2",
+  "auc": 0.99885
+ },
+ {
+  "table": "T28",
+  "host": "G9",
+  "recipe": "G2",
+  "auc": 0.99835
+ },
+ {
+  "table": "T28",
+  "host": "G5",
+  "recipe": "G3",
+  "auc": 0.9989
+ },
+ {
+  "table": "T28",
+  "host": "G9",
+  "recipe": "G3",
+  "auc": 0.9566
+ },
+ {
+  "table": "T28",
+  "host": "G5",
+  "recipe": "G4",
+  "auc": 0.9872
+ },
+ {
+  "table": "T28",
+  "host": "G9",
+  "recipe": "G4",
+  "auc": 0.99915
+ },
+ {
+  "table": "T28",
+  "host": "G5",
+  "recipe": "G5",
+  "auc": 0.81535
+ },
+ {
+  "table": "T28",
+  "host": "G9",
+  "recipe": "G5",
+  "auc": 1.0
+ },
+ {
+  "table": "T28",
+  "host": "G5",
+  "recipe": "G6",
+  "auc": 0.95445
+ },
+ {
+  "table": "T28",
+  "host": "G9",
+  "recipe": "G6",
+  "auc": 1.0
+ },
+ {
+  "table": "T28",
+  "host": "G5",
+  "recipe": "G7",
+  "auc": 0.98785
+ },
+ {
+  "table": "T28",
+  "host": "G9",
+  "recipe": "G7",
+  "auc": 0.9825
+ },
+ {
+  "table": "T28",
+  "host": "G5",
+  "recipe": "G8",
+  "auc": 1.0
+ },
+ {
+  "table": "T28",
+  "host": "G9",
+  "recipe": "G8",
+  "auc": 0.9518
+ },
+ {
+  "table": "T28",
+  "host": "G5",
+  "recipe": "G9",
+  "auc": 1.0
+ },
+ {
+  "table": "T28",
+  "host": "G9",
+  "recipe": "G9",
+  "auc": 0.7972
+ },
+ {
+  "table": "T29",
+  "host": "G2",
+  "recipe": "G1",
+  "auc": 0.9197
+ },
+ {
+  "table": "T29",
+  "host": "G2",
+  "recipe": "G2",
+  "auc": 0.4588
+ },
+ {
+  "table": "T29",
+  "host": "G2",
+  "recipe": "G3",
+  "auc": 0.9969
+ },
+ {
+  "table": "T29",
+  "host": "G2",
+  "recipe": "G4",
+  "auc": 0.9002
+ },
+ {
+  "table": "T29",
+  "host": "G2",
+  "recipe": "G5",
+  "auc": 0.99745
+ },
+ {
+  "table": "T29",
+  "host": "G2",
+  "recipe": "G6",
+  "auc": 0.95745
+ },
+ {
+  "table": "T29",
+  "host": "G2",
+  "recipe": "G7",
+  "auc": 0.985
+ },
+ {
+  "table": "T29",
+  "host": "G2",
+  "recipe": "G8",
+  "auc": 0.9978
+ },
+ {
+  "table": "T29",
+  "host": "G2",
+  "recipe": "G9",
+  "auc": 0.9985
+ },
+ {
+  "table": "T30",
+  "host": "G8",
+  "recipe": "G1",
+  "auc": 0.9909
+ },
+ {
+  "table": "T30",
+  "host": "G8",
+  "recipe": "G2",
+  "auc": 0.9965
+ },
+ {
+  "table": "T30",
+  "host": "G8",
+  "recipe": "G3",
+  "auc": 0.9963
+ },
+ {
+  "table": "T30",
+  "host": "G8",
+  "recipe": "G4",
+  "auc": 0.98315
+ },
+ {
+  "table": "T30",
+  "host": "G8",
+  "recipe": "G5",
+  "auc": 0.9996
+ },
+ {
+  "table": "T30",
+  "host": "G8",
+  "recipe": "G6",
+  "auc": 0.99645
+ },
+ {
+  "table": "T30",
+  "host": "G8",
+  "recipe": "G7",
+  "auc": 0.98735
+ },
+ {
+  "table": "T30",
+  "host": "G8",
+  "recipe": "G8",
+  "auc": 0.99695
+ },
+ {
+  "table": "T30",
+  "host": "G8",
+  "recipe": "G9",
+  "auc": 0.9501
+ },
+ {
+  "table": "T31",
+  "host": "G3",
+  "recipe": "G1",
+  "auc": 0.9737
+ },
+ {
+  "table": "T31",
+  "host": "G3",
+  "recipe": "G2",
+  "auc": 0.9817
+ },
+ {
+  "table": "T31",
+  "host": "G3",
+  "recipe": "G3",
+  "auc": 0.85405
+ },
+ {
+  "table": "T31",
+  "host": "G3",
+  "recipe": "G4",
+  "auc": 0.9627
+ },
+ {
+  "table": "T31",
+  "host": "G3",
+  "recipe": "G5",
+  "auc": 0.96695
+ },
+ {
+  "table": "T31",
+  "host": "G3",
+  "recipe": "G6",
+  "auc": 0.956
+ },
+ {
+  "table": "T31",
+  "host": "G3",
+  "recipe": "G7",
+  "auc": 0.89485
+ },
+ {
+  "table": "T31",
+  "host": "G3",
+  "recipe": "G8",
+  "auc": 0.98075
+ },
+ {
+  "table": "T31",
+  "host": "G3",
+  "recipe": "G9",
+  "auc": 0.94525
+ },
+ {
+  "table": "T33",
+  "host": "G9",
+  "recipe": "G1",
+  "auc": 0.99605
+ },
+ {
+  "table": "T33",
+  "host": "G9",
+  "recipe": "G2",
+  "auc": 0.99325
+ },
+ {
+  "table": "T33",
+  "host": "G9",
+  "recipe": "G3",
+  "auc": 0.9999
+ },
+ {
+  "table": "T33",
+  "host": "G9",
+  "recipe": "G4",
+  "auc": 0.9944
+ },
+ {
+  "table": "T33",
+  "host": "G9",
+  "recipe": "G5",
+  "auc": 0.9998
+ },
+ {
+  "table": "T33",
+  "host": "G9",
+  "recipe": "G6",
+  "auc": 0.99835
+ },
+ {
+  "table": "T33",
+  "host": "G9",
+  "recipe": "G7",
+  "auc": 0.99945
+ },
+ {
+  "table": "T33",
+  "host": "G9",
+  "recipe": "G8",
+  "auc": 0.9978
+ },
+ {
+  "table": "T33",
+  "host": "G9",
+  "recipe": "G9",
+  "auc": 0.9996
+ },
+ {
+  "table": "T34",
+  "host": "G4",
+  "recipe": "G1",
+  "auc": 0.67905
+ },
+ {
+  "table": "T34",
+  "host": "G4",
+  "recipe": "G2",
+  "auc": 0.98115
+ },
+ {
+  "table": "T34",
+  "host": "G4",
+  "recipe": "G3",
+  "auc": 0.98455
+ },
+ {
+  "table": "T34",
+  "host": "G4",
+  "recipe": "G4",
+  "auc": 0.5436
+ },
+ {
+  "table": "T34",
+  "host": "G4",
+  "recipe": "G5",
+  "auc": 0.96875
+ },
+ {
+  "table": "T34",
+  "host": "G4",
+  "recipe": "G6",
+  "auc": 0.74375
+ },
+ {
+  "table": "T34",
+  "host": "G4",
+  "recipe": "G7",
+  "auc": 0.9078
+ },
+ {
+  "table": "T34",
+  "host": "G4",
+  "recipe": "G8",
+  "auc": 0.9994
+ },
+ {
+  "table": "T34",
+  "host": "G4",
+  "recipe": "G9",
+  "auc": 0.99745
+ },
+ {
+  "table": "T35",
+  "host": "G7",
+  "recipe": "G1",
+  "auc": 0.9729
+ },
+ {
+  "table": "T35",
+  "host": "G7",
+  "recipe": "G2",
+  "auc": 0.9934
+ },
+ {
+  "table": "T35",
+  "host": "G7",
+  "recipe": "G3",
+  "auc": 0.9758
+ },
+ {
+  "table": "T35",
+  "host": "G7",
+  "recipe": "G4",
+  "auc": 0.98365
+ },
+ {
+  "table": "T35",
+  "host": "G7",
+  "recipe": "G5",
+  "auc": 0.99875
+ },
+ {
+  "table": "T35",
+  "host": "G7",
+  "recipe": "G6",
+  "auc": 0.97025
+ },
+ {
+  "table": "T35",
+  "host": "G7",
+  "recipe": "G7",
+  "auc": 0.9063
+ },
+ {
+  "table": "T35",
+  "host": "G7",
+  "recipe": "G8",
+  "auc": 0.9304
+ },
+ {
+  "table": "T35",
+  "host": "G7",
+  "recipe": "G9",
+  "auc": 0.9328
+ },
+ {
+  "table": "T36",
+  "host": "G1",
+  "recipe": "G1",
+  "auc": 0.47765
+ },
+ {
+  "table": "T36",
+  "host": "G3",
+  "recipe": "G1",
+  "auc": 0.92865
+ },
+ {
+  "table": "T36",
+  "host": "G4",
+  "recipe": "G1",
+  "auc": 0.70985
+ },
+ {
+  "table": "T36",
+  "host": "G1",
+  "recipe": "G2",
+  "auc": 0.67145
+ },
+ {
+  "table": "T36",
+  "host": "G3",
+  "recipe": "G2",
+  "auc": 0.97315
+ },
+ {
+  "table": "T36",
+  "host": "G4",
+  "recipe": "G2",
+  "auc": 0.8558
+ },
+ {
+  "table": "T36",
+  "host": "G1",
+  "recipe": "G3",
+  "auc": 0.9814
+ },
+ {
+  "table": "T36",
+  "host": "G3",
+  "recipe": "G3",
+  "auc": 0.77255
+ },
+ {
+  "table": "T36",
+  "host": "G4",
+  "recipe": "G3",
+  "auc": 0.96215
+ },
+ {
+  "table": "T36",
+  "host": "G1",
+  "recipe": "G4",
+  "auc": 0.65125
+ },
+ {
+  "table": "T36",
+  "host": "G3",
+  "recipe": "G4",
+  "auc": 0.89265
+ },
+ {
+  "table": "T36",
+  "host": "G4",
+  "recipe": "G4",
+  "auc": 0.73125
+ },
+ {
+  "table": "T36",
+  "host": "G1",
+  "recipe": "G5",
+  "auc": 0.7621
+ },
+ {
+  "table": "T36",
+  "host": "G3",
+  "recipe": "G5",
+  "auc": 0.9031
+ },
+ {
+  "table": "T36",
+  "host": "G4",
+  "recipe": "G5",
+  "auc": 0.575475
+ },
+ {
+  "table": "T36",
+  "host": "G1",
+  "recipe": "G6",
+  "auc": 0.7356
+ },
+ {
+  "table": "T36",
+  "host": "G3",
+  "recipe": "G6",
+  "auc": 0.86315
+ },
+ {
+  "table": "T36",
+  "host": "G4",
+  "recipe": "G6",
+  "auc": 0.5734
+ },
+ {
+  "table": "T36",
+  "host": "G1",
+  "recipe": "G7",
+  "auc": 0.5562
+ },
+ {
+  "table": "T36",
+  "host": "G3",
+  "recipe": "G7",
+  "auc": 0.91655
+ },
+ {
+  "table": "T36",
+  "host": "G4",
+  "recipe": "G7",
+  "auc": 0.69085
+ },
+ {
+  "table": "T36",
+  "host": "G1",
+  "recipe": "G8",
+  "auc": 0.91605
+ },
+ {
+  "table": "T36",
+  "host": "G3",
+  "recipe": "G8",
+  "auc": 0.99405
+ },
+ {
+  "table": "T36",
+  "host": "G4",
+  "recipe": "G8",
+  "auc": 0.9868
+ },
+ {
+  "table": "T36",
+  "host": "G1",
+  "recipe": "G9",
+  "auc": 0.68265
+ },
+ {
+  "table": "T36",
+  "host": "G3",
+  "recipe": "G9",
+  "auc": 0.9166
+ },
+ {
+  "table": "T36",
+  "host": "G4",
+  "recipe": "G9",
+  "auc": 0.819
+ },
+ {
+  "table": "T37",
+  "host": "G9",
+  "recipe": "G1",
+  "auc": 0.99965
+ },
+ {
+  "table": "T37",
+  "host": "G9",
+  "recipe": "G2",
+  "auc": 0.9999
+ },
+ {
+  "table": "T37",
+  "host": "G9",
+  "recipe": "G3",
+  "auc": 0.97255
+ },
+ {
+  "table": "T37",
+  "host": "G9",
+  "recipe": "G4",
+  "auc": 0.9992
+ },
+ {
+  "table": "T37",
+  "host": "G9",
+  "recipe": "G5",
+  "auc": 0.9991
+ },
+ {
+  "table": "T37",
+  "host": "G9",
+  "recipe": "G6",
+  "auc": 0.9959
+ },
+ {
+  "table": "T37",
+  "host": "G9",
+  "recipe": "G7",
+  "auc": 0.96585
+ },
+ {
+  "table": "T37",
+  "host": "G9",
+  "recipe": "G8",
+  "auc": 0.91075
+ },
+ {
+  "table": "T37",
+  "host": "G9",
+  "recipe": "G9",
+  "auc": 0.7813
+ },
+ {
+  "table": "T38",
+  "host": "G9",
+  "recipe": "G1",
+  "auc": 0.92535
+ },
+ {
+  "table": "T38",
+  "host": "G9",
+  "recipe": "G2",
+  "auc": 0.9038
+ },
+ {
+  "table": "T38",
+  "host": "G9",
+  "recipe": "G3",
+  "auc": 0.97065
+ },
+ {
+  "table": "T38",
+  "host": "G9",
+  "recipe": "G4",
+  "auc": 0.79725
+ },
+ {
+  "table": "T38",
+  "host": "G9",
+  "recipe": "G5",
+  "auc": 0.99885
+ },
+ {
+  "table": "T38",
+  "host": "G9",
+  "recipe": "G6",
+  "auc": 0.8838
+ },
+ {
+  "table": "T38",
+  "host": "G9",
+  "recipe": "G7",
+  "auc": 0.7757
+ },
+ {
+  "table": "T38",
+  "host": "G9",
+  "recipe": "G8",
+  "auc": 0.9898
+ },
+ {
+  "table": "T38",
+  "host": "G9",
+  "recipe": "G9",
+  "auc": 0.88065
+ }
+]

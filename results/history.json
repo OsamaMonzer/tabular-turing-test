@@ -1,0 +1,21 @@
+{
+ "note": "Public leaderboard scores of the submissions that set a new best, 22 to 27 December 2026 (Kuala Lumpur time). The board shows three decimals.",
+ "public": [
+  {"when": "2026-12-22T00:00", "score": 0.889, "what": "Starting point"},
+  {"when": "2026-12-22T14:19", "score": 0.901, "what": "One model per table"},
+  {"when": "2026-12-22T17:00", "score": 0.907, "what": "G2 joins two rows"},
+  {"when": "2026-12-22T21:50", "score": 0.924, "what": "G5 is SMOTE"},
+  {"when": "2026-12-23T08:00", "score": 0.937, "what": "TabPFN per table"},
+  {"when": "2026-12-23T13:28", "score": 0.950, "what": "Links between columns"},
+  {"when": "2026-12-23T17:23", "score": 0.961, "what": "True G1 recipe"},
+  {"when": "2026-12-24T08:00", "score": 0.968, "what": "Generators present per table"},
+  {"when": "2026-12-24T16:29", "score": 0.970, "what": "First exact rules"},
+  {"when": "2026-12-25T00:25", "score": 0.973, "what": "Exact rules in 26 tables"},
+  {"when": "2026-12-25T10:09", "score": 0.975, "what": "Better naming models"},
+  {"when": "2026-12-25T21:53", "score": 0.976, "what": "Shared values"},
+  {"when": "2026-12-26T10:17", "score": 0.977, "what": "Related tables together"},
+  {"when": "2026-12-26T16:23", "score": 0.978, "what": "Plain-column model"},
+  {"when": "2026-12-27T09:28", "score": 0.981, "what": "Stack of small parts"}
+ ],
+ "final": {"public": 0.98157, "public_place": 21, "private": 0.97906, "private_place": 22, "teams": 295, "first_place_private": 0.99132}
+}

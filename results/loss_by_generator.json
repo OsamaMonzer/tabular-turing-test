@@ -1,0 +1,41 @@
+{
+ "note": "Estimated leaderboard points lost per generator, for the submission that scored 0.973 on 25 December. The split is implied by the model's own probabilities and scaled so that the total matches the board. Single values are rough.",
+ "generators": {
+  "G1": {
+   "detection": 0.00164,
+   "naming": 0.00333
+  },
+  "G2": {
+   "detection": 0.00185,
+   "naming": 0.00112
+  },
+  "G3": {
+   "detection": 0.00024,
+   "naming": 0.00128
+  },
+  "G4": {
+   "detection": 0.00199,
+   "naming": 0.00276
+  },
+  "G5": {
+   "detection": 0.00172,
+   "naming": 0.00098
+  },
+  "G6": {
+   "detection": 0.00088,
+   "naming": 0.00186
+  },
+  "G7": {
+   "detection": 0.00026,
+   "naming": 0.00289
+  },
+  "G8": {
+   "detection": 8e-05,
+   "naming": 0.00149
+  },
+  "G9": {
+   "detection": 0.00017,
+   "naming": 0.00227
+  }
+ }
+}
